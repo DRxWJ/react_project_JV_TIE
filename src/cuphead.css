@@ -1,0 +1,420 @@
+@font-face {
+    font-family: "ch-vogue-bold";
+    src: url(/public/cuphead/CupheadVogue-ExtraBold.woff) format("woff");
+}
+.biv{
+    background: #f5f5f5;
+    color: #2C2C2C;
+}
+.biv .im3{
+    z-index: 25;
+    top: 0;
+    left: 0;
+    scale: 0.4;
+    transform: translate(-65%,-50%);
+}
+
+.biv .bar{
+    position: fixed;
+    background-color: #212121e3;
+    height: 120px;
+    width: 100%;
+    z-index: 10;
+    box-shadow: 0px 0px 40px 40px #212121e7;
+}
+
+.biv .bar div{
+    display: flex;
+    align-items: center;
+    padding-top: 45px;
+    justify-content: end;
+    padding-right: 5%;
+    font-size: 26px;
+    font-weight: bold;
+    gap: 30px;
+    color: white;
+}
+.cuphead .cont1{
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+}
+.cuphead .head{
+    display: flex;
+    justify-content: start;
+    margin-bottom: 36px;
+}
+.cuphead .head img{
+    max-width: 380px;
+}
+.body{
+    display: flex;
+    max-width: 1180px;
+    width: 100%;
+    margin: auto;
+}
+.cuphead .dlc,.cuphead .maing{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+}
+.cuphead .dlc div,.cuphead .maing div{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.cuphead .dlc div img,.cuphead .maing div img{
+    width: 100%;
+}
+.cuphead .maing{
+    background-color: #FFCF10;
+}
+.cuphead .dlc{
+    background-color: #a0e1c0;
+}
+.cuphead .gap1{
+    gap: 30px;
+}
+.cuphead #bt1,.cuphead #bt2{
+    background-color: #3f3451;
+    transition: background 0.2s;
+    width: auto;
+    font-size: 22px;
+    border-radius: 0.25em;
+    padding: 0.6em 1em;
+    color: #ece8e7;
+    cursor: pointer;
+    max-width: 103px;
+    align-self: center;
+}
+.cuphead #bt1:hover,.cuphead #bt2:hover{
+    background-color: #acacac;
+}
+.cuphead #pop1,.cuphead #pop2 {
+    width: 1240px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    height: 100%;
+    gap: 80px;
+}
+.cuphead #bgpop1{
+    background-color: rgba(255, 209, 24, 0.98);
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    z-index: 0;
+}
+.cuphead .closebt{
+    font-family: "ch-vogue-bold";
+    color: black;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: color 0.2s;
+    position: fixed;
+    right: 20px;
+    top: 30px;
+    z-index: 3;
+    font-weight: bold;
+}
+.cuphead .closebt .xmark{
+    font-size: 0.8rem;
+}
+.cuphead .closebt:hover{
+    color: red;
+}
+.cuphead .ddwtd{
+    width: 440px;
+}
+.cuphead .forms{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    width: 80%;
+    gap: 30px;
+}
+.cuphead .forms img{
+    height: 60px;
+    object-fit: contain;
+}
+.cuphead .plat1{
+    color: #433650;
+    font-size: 1.6em;
+    line-height: 1.4;
+    font-family: "ch-vogue-bold";
+    text-transform: uppercase;
+    padding-bottom: 30px;
+    border-bottom: white solid 1px;
+    width: 100%;
+}
+.cuphead #bgpop1.invisible{
+    visibility: hidden;
+}
+.cuphead #bgpop1.visible{
+    visibility: visible;
+}
+.cuphead #bgpop2{
+    background-color: #a0e1c0fa;
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    z-index: 0;
+}
+.cuphead #bgpop2.invisible{
+    visibility: hidden;
+}
+.cuphead #bgpop2.visible{
+    visibility: visible;
+}
+.cuphead .flex{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+.cuphead .flex img{
+    height: 40px;
+    object-fit: contain;
+}
+.cuphead .foot{
+    font-family: "ch-vogue-bold";
+    font-size: 1.4em;
+    margin-top: 60px;
+}
+.cuphead .cont2{
+    width: 100%;
+    background-color: #a0e1c0;
+    display: flex;
+    justify-content: center;
+}
+.cuphead .cont2 iframe{
+    width: 1180px;
+    height: 700px;
+    border: none;
+    padding-top: 3%;
+    padding-bottom: 2.5%;
+}
+.cuphead .cont3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    width: 1180px;
+    margin: auto;
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+.cuphead .cont3 img{
+    width: 50%;
+}
+.cuphead .cont3 div{
+    width: 43%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    text-align: left;
+}
+.cuphead .cont3 div h2{
+    font-size: 2.8em;
+    line-height: 1.2em;
+    font-family: "ch-vogue-bold";
+    color: #3f3451;
+    margin-bottom: 30px;
+}
+.cuphead .cont3 div img{
+    width: 126px;
+}
+.cuphead .cont3 div a{
+    color: #2C2C2C;
+    font-weight: bold;
+}
+.cuphead .cont3 div p{
+    font-size: 1em;
+    line-height: 1.4em;
+}
+.cuphead iframe{
+    border: none;
+}
+.cuphead .cont4{
+    background-color: #FFCF10;
+}
+.cuphead .sou1{
+    width: 1180px;
+    margin: auto;
+    padding: 50px 0;
+}
+.cuphead .sou1 h2{
+    font-size: 2.8em;
+    line-height: 1.2em;
+    font-family: "ch-vogue-bold";
+    margin-bottom: 80px;
+}
+.cuphead .ss1{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+.cuphead .ss1 div{
+    width: 50%;
+    height: 313px;
+}
+.cuphead .sou1 p{
+    width: 46%;
+    text-align: left;
+    font-size: 1.2em;
+}
+.cuphead .ss1 iframe{
+    width: 100%;
+    height: 100%;
+}
+.cuphead .sou2{
+    width: 1180px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+.cuphead .sou2 img{
+    width: 15%;
+    padding: 0 20px;
+}
+.cuphead .sou2 .sline,.line{
+    width: 1180px;
+    height: 2px;
+    background: rgb(234, 190, 48);
+    margin: auto;
+}
+.cuphead .right{
+    text-align: left;
+}
+.cuphead .left{
+    text-align: right;
+}
+.cuphead .sou3{
+    display: flex;
+    align-items: center;
+    width: 1180px;
+    margin: auto;
+    justify-content: space-between;
+    gap: 30px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.cuphead .sou3 p{
+    width: 100%;
+}
+.cuphead .sou3 img{
+    width: 14%;
+}
+.cuphead .sou4{
+    display: flex;
+    align-items: center;
+    width: 1180px;
+    margin: auto;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    height: 160px;
+    justify-content: center;
+}
+.cuphead .sou4 .right, .cuphead .sou4 .left{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.cuphead .sou4 div img{
+    width: 45%;
+}
+.cuphead .verli{
+    width: 4px;
+    height: 100%;
+    background: rgb(234, 190, 48);
+}
+.cuphead .sou5{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1180px;
+    margin: auto;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    gap: 40px;
+    text-align: left;
+    font-weight: 600;
+}
+.cuphead .sou6{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1180px;
+    margin: auto;
+    height: 160px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.cuphead .sou6 .left, .cuphead .sou6 .right{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.cuphead .sou6 .verli{
+    width: 2px;
+    height: 100%;
+    background: rgb(234, 190, 48);
+}
+.cuphead .sou6 .left{
+    justify-content: flex-end;
+    padding-right: 20px;
+    gap: 30px;
+}
+.cuphead .sou6 .right{
+    justify-content: flex-start;
+    padding-left: 30px;
+    gap: 30px;
+}
+.cuphead .sou7{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1180px;
+    margin: auto;
+    height: 160px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.cuphead .sou7 .left, .cuphead .sou7 .right{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.cuphead .sou7 .verli{
+    width: 2px;
+    height: 100%;
+    background: rgb(234, 190, 48);
+}
+.cuphead .sou7 .left{
+    justify-content: flex-end;
+    padding-right: 20px;
+    gap: 30px;
+}
+.cuphead .sou7 .right{
+    justify-content: flex-start;
+    padding-left: 30px;
+    gap: 30px;
+}
+body{
+    padding-bottom: 0;
+}

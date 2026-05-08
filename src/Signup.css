@@ -1,0 +1,111 @@
+
+
+/* center page */
+.auth {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url(/public/TIE/all1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    gap: 40px;
+}
+.auth *{
+    position: relative;
+    z-index: 20;
+}
+.auth::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    left: 0;
+    height: 120%;
+    background: rgba(0, 0, 0, 0.5); /* 👈 opacity control */
+    z-index: 1;
+}
+
+/* card */
+.auth form {
+    width: 320px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+    scale: 1.2;
+}
+
+/* title */
+.auth h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 10px;
+    scale: 1.2;
+  letter-spacing: 2px;
+}
+
+/* inputs */
+.auth input {
+  padding: 12px 14px;
+
+  border: none;
+  outline: none;
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+.auth input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 10px rgba(255, 60, 60, 0.4);
+}
+
+/* button */
+.auth button {
+  padding: 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(90deg, #ff3c3c, #ff9a3c);
+  color: white;
+
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.auth button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255, 60, 60, 0.5);
+}
+
+/* error text */
+.auth p {
+  text-align: center;
+  font-size: 13px;
+  color: #ff4d4d;
+}
+
+/* link style (if you add "go to signup/login") */
+.auth a {
+  color: #ff9a3c;
+  text-align: center;
+  font-size: 13px;
+  text-decoration: none;
+  margin-top: 5px;
+}
+
+.auth a:hover {
+  text-decoration: underline;
+}
