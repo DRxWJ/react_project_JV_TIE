@@ -418,3 +418,254 @@
 body{
     padding-bottom: 0;
 }
+@media (max-width: 1280px){
+
+    .cuphead .cont1,
+    .cuphead .body,
+    .cuphead .cont3,
+    .cuphead .sou1,
+    .cuphead .sou2,
+    .cuphead .sou3,
+    .cuphead .sou4,
+    .cuphead .sou5,
+    .cuphead .sou6,
+    .cuphead .sou7,
+    .cuphead .cont2 iframe,
+    .cuphead #pop1,
+    .cuphead #pop2{
+        width: 92%;
+        max-width: 100%;
+    }
+
+    .cuphead .cont2 iframe{
+        height: 620px;
+    }
+}
+
+
+@media (max-width: 992px){
+
+    .biv .bar{
+        height: 90px;
+    }
+
+    .biv .bar div{
+        padding-top: 30px;
+        font-size: 18px;
+        gap: 18px;
+    }
+
+    .cuphead .head{
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .cuphead .head img{
+        width: 280px;
+    }
+
+    .body{
+        flex-direction: column;
+    }
+
+    .cuphead .dlc,
+    .cuphead .maing{
+        width: 100%;
+        padding: 40px 25px;
+    }
+
+    .cuphead .cont3{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cuphead .cont3 img{
+        width: 100%;
+    }
+
+    .cuphead .cont3 div{
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .cuphead .cont3 div h2{
+        font-size: 2.2em;
+    }
+
+    .cuphead .ss1{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .cuphead .ss1 div,
+    .cuphead .sou1 p{
+        width: 100%;
+    }
+
+    .cuphead .sou1 h2{
+        font-size: 2.2em;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .cuphead .sou2{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .cuphead .sou2 img{
+        width: 90px;
+    }
+
+    .cuphead .sou3{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cuphead .sou3 img{
+        width: 80px;
+    }
+
+    .cuphead .sou4,
+    .cuphead .sou6,
+    .cuphead .sou7{
+        flex-direction: column;
+        height: auto;
+        gap: 30px;
+    }
+
+    .cuphead .sou4 .right,
+    .cuphead .sou4 .left,
+    .cuphead .sou6 .right,
+    .cuphead .sou6 .left,
+    .cuphead .sou7 .right,
+    .cuphead .sou7 .left{
+        justify-content: center;
+        text-align: center;
+        padding: 0;
+    }
+
+    .cuphead .verli{
+        width: 100%;
+        height: 2px;
+    }
+
+    .cuphead .sou5{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cuphead .cont2 iframe{
+        height: 500px;
+    }
+
+    .cuphead .forms{
+        width: 100%;
+        gap: 20px;
+    }
+
+    .cuphead .ddwtd{
+        width: 300px;
+    }
+}
+
+
+@media (max-width: 600px){
+
+    .biv .im3{
+        scale: 0.25;
+        transform: translate(-90%, -70%);
+    }
+
+    .biv .bar{
+        height: 75px;
+    }
+
+    .biv .bar div{
+        padding-top: 22px;
+        font-size: 14px;
+        gap: 12px;
+        padding-right: 20px;
+    }
+
+    .cuphead .head img{
+        width: 210px;
+    }
+
+    .cuphead .gap1{
+        gap: 18px;
+    }
+
+    .cuphead #bt1,
+    .cuphead #bt2{
+        font-size: 16px;
+        padding: 0.5em 0.9em;
+    }
+
+    .cuphead .plat1{
+        font-size: 1.1em;
+        text-align: center;
+    }
+
+    .cuphead .forms img{
+        height: 42px;
+    }
+
+    .cuphead .cont3 div h2,
+    .cuphead .sou1 h2{
+        font-size: 1.7em;
+        line-height: 1.2;
+    }
+
+    .cuphead .cont3 div p,
+    .cuphead .sou1 p,
+    .cuphead .sou3 p{
+        font-size: 0.95em;
+        line-height: 1.6;
+    }
+
+    .cuphead .cont2 iframe{
+        height: 300px;
+    }
+
+    .cuphead .sou2 img{
+        width: 65px;
+        padding: 0 10px;
+    }
+
+    .cuphead .sou4 div img{
+        width: 70%;
+    }
+
+    .cuphead .sou5{
+        gap: 20px;
+        font-size: 0.95em;
+    }
+
+    .cuphead .foot{
+        font-size: 1em;
+        text-align: center;
+    }
+
+    .cuphead .closebt{
+        top: 18px;
+        right: 16px;
+        font-size: 0.9rem;
+    }
+
+    .cuphead #pop1,
+    .cuphead #pop2{
+        gap: 40px;
+    }
+
+    .cuphead .flex{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .cuphead .flex img{
+        height: 30px;
+    }
+}

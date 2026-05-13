@@ -109,3 +109,68 @@
 .auth a:hover {
   text-decoration: underline;
 }
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 1024px) {
+
+  .auth form {
+    width: 300px;
+    scale: 1.05;
+    padding: 24px;
+  }
+
+  .auth h2 {
+    scale: 1.05;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 600px) {
+
+  .auth {
+    gap: 25px;
+    padding: 20px;
+  }
+
+  .auth form {
+    width: 100%;
+    max-width: 320px;
+    scale: 1;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+  }
+
+  .auth h2 {
+    font-size: 18px;
+    scale: 1;
+    letter-spacing: 1px;
+  }
+
+  .auth input {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .auth button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .auth p,
+  .auth a {
+    font-size: 12px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 400px) {
+
+  .auth form {
+    max-width: 280px;
+  }
+}

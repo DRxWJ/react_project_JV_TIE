@@ -351,3 +351,326 @@ body{
 .hollow .slids a:hover{
     background-color: rgba(255, 255, 255, 0.901);
 }
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1280px){
+
+    .hollow .cont2,
+    .hollow .cont3,
+    .hollow .cont4,
+    .hollow .cont5,
+    .hollow .cont6,
+    .hollow .cont7,
+    .hollow .cont8,
+    .hollow .cont9,
+    .hollow .cont10{
+        width: 92%;
+    }
+
+    .hollow .cont3{
+        height: 65vh;
+    }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 992px){
+
+    .ouf{
+        height: 90px;
+        align-items: center;
+    }
+
+    .ouf div{
+        padding-top: 0;
+        font-size: 18px;
+        gap: 18px;
+        padding-right: 20px;
+    }
+
+    .ouf .im3{
+        scale: 0.28;
+        transform: translate(-85%, -70%);
+    }
+
+    .hollow .cont1{
+        height: 55vh;
+    }
+
+    .hollow .logomain{
+        width: 60%;
+        top: 58%;
+    }
+
+    .hollow .cont2 h1,
+    .hollow .cont6 h1,
+    .hollow .cont8 h1,
+    .hollow .cont9 h1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .hollow .slids{
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hollow .slids div,
+    .hollow .slids img{
+        width: 100%;
+    }
+
+    .hollow .slids div{
+        align-items: center;
+    }
+
+    .hollow .slids div h3{
+        font-size: 1.7rem;
+    }
+
+    .hollow .cont3{
+        height: 50vh;
+    }
+
+    .hollow .cont4{
+        padding-top: 80px;
+        gap: 30px;
+    }
+
+    .hollow #xbox{
+        width: 45%;
+    }
+
+    .hollow .packs{
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .hollow .packs div{
+        width: 40%;
+        text-align: center;
+        align-items: center;
+    }
+
+    .hollow .cont6{
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hollow .cont6 div{
+        width: 100%;
+        align-items: center;
+    }
+
+    .hollow .cont6 img{
+        width: 100%;
+    }
+
+    .hollow .cont7{
+        padding-top: 80px;
+    }
+
+    .hollow .cont7 img{
+        width: 100%;
+    }
+
+    .hollow .cont7 div{
+        font-size: 1.2rem;
+    }
+
+    .hollow .sous{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hollow .sous div{
+        width: 100%;
+    }
+
+    .hollow .slids1{
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hollow .slids1 img{
+        width: 100%;
+    }
+
+    .hollow .slids1 div{
+        align-items: center;
+    }
+
+    .hollow .slids1 div h2{
+        font-size: 1.5rem;
+    }
+
+    .hollow .cont10{
+        padding-top: 80px;
+    }
+
+    .hollow .cont10 .slids{
+        gap: 60px;
+    }
+
+    .hollow .cont10 .slids div{
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px){
+
+    .ouf{
+        height: 75px;
+    }
+
+    .ouf div{
+        font-size: 13px;
+        gap: 10px;
+        padding-right: 15px;
+    }
+
+    .ouf .im3{
+        scale: 0.22;
+        transform: translate(-105%, -90%);
+    }
+
+    .hollow .cont1{
+        height: 42vh;
+    }
+
+    .hollow .logomain{
+        width: 75%;
+        top: 55%;
+    }
+
+    .hollow .cont2{
+        padding-top: 25px;
+    }
+
+    .hollow .cont2 h1,
+    .hollow .cont6 h1,
+    .hollow .cont8 h1,
+    .hollow .cont9 h1{
+        font-size: 1.5rem;
+        line-height: 1.3;
+    }
+
+    .hollow .slids div h3{
+        font-size: 1.3rem;
+    }
+
+    .hollow .slids div ul,
+    .hollow .slids div p,
+    .hollow .cont6 p,
+    .hollow .sous p,
+    .hollow .packs div p{
+        font-size: 0.8rem;
+        line-height: 1.6;
+    }
+
+    .hollow .cont3{
+        height: 300px;
+        padding-top: 40px;
+    }
+
+    .hollow .cont4{
+        padding-top: 50px;
+    }
+
+    .hollow #xbox{
+        width: 100%;
+    }
+
+    .hollow .packs{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hollow .packs div{
+        width: 100%;
+    }
+
+    .hollow .cont5 h3{
+        text-align: center;
+        font-size: 1.4rem;
+    }
+
+    .hollow .cont6{
+        padding-top: 70px;
+    }
+
+    .hollow .cont6 a,
+    .hollow .sous a,
+    .hollow .slids a{
+        width: 100%;
+        text-align: center;
+        padding: 14px 20px;
+        font-size: 0.85rem;
+    }
+
+    .hollow .cont7{
+        gap: 10px;
+        padding-top: 60px;
+    }
+
+    .hollow .cont7 div{
+        font-size: 1rem;
+    }
+
+    .hollow .sous{
+        margin-top: 25px;
+        gap: 50px;
+    }
+
+    .hollow .sous div{
+        gap: 25px;
+    }
+
+    .hollow .cont9{
+        padding-top: 70px;
+    }
+
+    .hollow .slids1{
+        width: 100%;
+    }
+
+    .hollow .slids1 div h2{
+        font-size: 1.2rem;
+    }
+
+    .hollow .slids1 .rates{
+        gap: 15px;
+    }
+
+    .hollow .slids1 div ul{
+        font-size: 0.75rem;
+        line-height: 1.5;
+    }
+
+    .hollow .cont10{
+        gap: 50px;
+        padding-top: 70px;
+    }
+
+    .hollow .cont10 .slids div{
+        gap: 15px;
+    }
+
+    .hollow .cont10 .slids div h4{
+        font-size: 1rem;
+    }
+}

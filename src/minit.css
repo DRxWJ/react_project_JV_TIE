@@ -447,3 +447,205 @@ html{
     gap: 30px;
     color: white;
 }
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1280px){
+
+    .minit .cont{
+        width: 92vw;
+    }
+
+    .minit{
+        padding-bottom: 160px;
+    }
+
+    .minit .spans{
+        font-size: 150%;
+    }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 992px){
+
+    .ouf .bar{
+        height: 90px;
+    }
+
+    .ouf .bar div{
+        padding-top: 30px;
+        font-size: 18px;
+        gap: 18px;
+        padding-right: 20px;
+    }
+
+    .ouf .im3{
+        scale: 0.28;
+        transform: translate(-85%, -70%);
+    }
+
+    .minit .cont{
+        width: 96vw;
+    }
+
+    .minit{
+        padding-bottom: 120px;
+    }
+
+    .minit .spans{
+        font-size: 120%;
+        line-height: 1.8;
+        text-align: center;
+    }
+
+    .minit .dog,
+    .minit .fire,
+    .minit #player,
+    .minit #player1,
+    .minit #player3,
+    .minit #race,
+    .minit #crab1,
+    .minit #crab2,
+    .minit #crab3{
+        transform: scale(0.85);
+        transform-origin: center;
+    }
+
+    .minit .boat{
+        transform: scale(0.9);
+        transform-origin: center;
+    }
+
+    .minit #sholder{
+        width: 90%;
+        left: 5%;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px){
+
+    body{
+        padding-bottom: 80px;
+    }
+
+    .ouf .bar{
+        height: 75px;
+    }
+
+    .ouf .bar div{
+        padding-top: 22px;
+        font-size: 13px;
+        gap: 10px;
+        padding-right: 15px;
+    }
+
+    .ouf .im3{
+        scale: 0.22;
+        transform: translate(-105%, -90%);
+    }
+
+    .minit{
+        padding-bottom: 70px;
+    }
+
+    .minit .cont{
+        width: 100vw;
+        overflow-x: hidden;
+    }
+
+    .minit .spans{
+        font-size: 75%;
+        line-height: 1.6;
+        letter-spacing: 1px;
+        width: 90%;
+        margin: auto;
+        text-align: center;
+    }
+
+    .minit .dog,
+    .minit .fire,
+    .minit #player,
+    .minit #player1,
+    .minit #player3,
+    .minit #race,
+    .minit #crab1,
+    .minit #crab2,
+    .minit #crab3{
+        transform: scale(0.6);
+        transform-origin: center;
+    }
+
+    .minit .boat{
+        transform: scale(0.7);
+        transform-origin: center;
+    }
+
+    .minit #waterfall,
+    .minit #waterfall2,
+    .minit #waterfall3{
+        width: 5%;
+    }
+
+    .minit #lbeach,
+    .minit #ledge,
+    .minit #redge,
+    .minit #rbeach,
+    .minit #rb1,
+    .minit #rb2,
+    .minit #rtb1,
+    .minit #rtb2,
+    .minit #rtb3,
+    .minit #rbb1{
+        background-size: cover;
+    }
+
+    .minit #sholder{
+        width: 95%;
+        left: 2.5%;
+        gap: 10px;
+    }
+
+    .minit .house,
+    .minit .shore,
+    .minit #ocean,
+    .minit #ocean-text,
+    .minit #ocean-last,
+    .minit #island{
+        background-size: contain;
+    }
+}
+
+/* =========================
+   VERY SMALL DEVICES
+========================= */
+
+@media (max-width: 420px){
+
+    .minit .spans{
+        font-size: 60%;
+    }
+
+    .minit .dog,
+    .minit .fire,
+    .minit #player,
+    .minit #player1,
+    .minit #player3,
+    .minit #race,
+    .minit #crab1,
+    .minit #crab2,
+    .minit #crab3{
+        transform: scale(0.5);
+    }
+
+    .minit .boat{
+        transform: scale(0.6);
+    }
+}
